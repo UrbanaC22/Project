@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="custom_bot">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-6.93889390390723E-18 0 -0.00901252701583345"
+        rpy="0 0 0" />
+      <mass
+        value="0.097505362805929" />
+      <inertia
+        ixx="1.57376450188119E-05"
+        ixy="-2.51645712664334E-21"
+        ixz="-1.24029769799296E-22"
+        iyy="2.29483206682467E-05"
+        iyz="2.95121038859284E-22"
+        izz="3.34270811463899E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://custom_bot/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://custom_bot/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="FR_link">
+    <inertial>
+      <origin
+        xyz="0 0.002973 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.0011327" />
+      <inertia
+        ixx="2.1729E-08"
+        ixy="3.2518E-24"
+        ixz="-1.0547E-24"
+        iyy="3.6719E-08"
+        iyz="2.3237E-24"
+        izz="2.1729E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://custom_bot/meshes/FR_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://custom_bot/meshes/FR_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="FR_joint"
+    type="continuous">
+    <origin
+      xyz="0.015 -0.027 -0.013"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="FR_link" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="FL_link">
+    <inertial>
+      <origin
+        xyz="-6.9389E-18 -0.002973 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.0011327" />
+      <inertia
+        ixx="2.1729E-08"
+        ixy="3.126E-24"
+        ixz="1.1386E-24"
+        iyy="3.6719E-08"
+        iyz="3.2711E-25"
+        izz="2.1729E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://custom_bot/meshes/FL_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://custom_bot/meshes/FL_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="FL_joint"
+    type="continuous">
+    <origin
+      xyz="0.015 0.027 -0.013"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="FL_link" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="BR_link">
+    <inertial>
+      <origin
+        xyz="0 0.002973 -1.7347E-18"
+        rpy="0 0 0" />
+      <mass
+        value="0.0011327" />
+      <inertia
+        ixx="2.1729E-08"
+        ixy="4.1124E-24"
+        ixz="2.2863E-24"
+        iyy="3.6719E-08"
+        iyz="-1.0473E-24"
+        izz="2.1729E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://custom_bot/meshes/BR_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://custom_bot/meshes/BR_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="BR_joint"
+    type="continuous">
+    <origin
+      xyz="-0.015 -0.027 -0.013"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="BR_link" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="BL_link">
+    <inertial>
+      <origin
+        xyz="0 -0.002973 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.0011327" />
+      <inertia
+        ixx="2.1729E-08"
+        ixy="3.7309E-24"
+        ixz="7.4476E-25"
+        iyy="3.6719E-08"
+        iyz="2.9028E-25"
+        izz="2.1729E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://custom_bot/meshes/BL_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://custom_bot/meshes/BL_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="BL_joint"
+    type="continuous">
+    <origin
+      xyz="-0.015 0.027 -0.013"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="BL_link" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="lidar_link">
+    <inertial>
+      <origin
+        xyz="0.00060339 0 -0.003"
+        rpy="0 0 0" />
+      <mass
+        value="0.00091454" />
+      <inertia
+        ixx="5.9238E-09"
+        ixy="-5.7456E-25"
+        ixz="1.9849E-25"
+        iyy="8.5516E-09"
+        iyz="3.3565E-27"
+        izz="9.4392E-09" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://custom_bot/meshes/lidar_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.50196 0.50196 0.50196 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://custom_bot/meshes/lidar_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="lidar_joint"
+    type="fixed">
+    <origin
+      xyz="0.018 0.0003621 0.006"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="lidar_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="camera_link">
+    <inertial>
+      <origin
+        xyz="-0.0018886 0 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.00040704" />
+      <inertia
+        ixx="2.3542E-09"
+        ixy="1.1148E-26"
+        ixz="3.5748E-26"
+        iyy="1.8046E-09"
+        iyz="4.5244E-25"
+        izz="1.8046E-09" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://custom_bot/meshes/camera_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.66667 0.66667 0.66667 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://custom_bot/meshes/camera_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="camera_joint"
+    type="fixed">
+    <origin
+      xyz="0.029 0 -0.009"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="camera_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+</robot>
