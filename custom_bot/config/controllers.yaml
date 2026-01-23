@@ -1,0 +1,47 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100
+    use_sim_time: true  
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    diff_drive_controller:
+      type: diff_drive_controller/DiffDriveController
+
+diff_drive_controller:
+  ros__parameters:
+    use_sim_time: true  
+    
+    left_wheel_names: ["FL_joint", "BL_joint"]
+    right_wheel_names: ["FR_joint", "BR_joint"]
+
+    wheel_separation: 0.228  
+    wheel_radius: 0.04     
+
+    publish_rate: 50.0
+    cmd_vel_timeout: 0.5
+
+    odom_frame_id: "odom"
+    base_frame_id: "base_footprint"  
+    enable_odom_tf: false  #when ekf_node started
+
+    pose_covariance_diagonal: [0.001, 0.001, 0.001, 0.001, 0.001, 0.01]
+    twist_covariance_diagonal: [0.001, 0.001, 0.001, 0.001, 0.001, 0.01]
+
+    linear:
+      x:
+        has_velocity_limits: true
+        max_velocity: 1.5
+        has_acceleration_limits: true
+        max_acceleration: 0.8
+
+    angular:
+      z:
+        has_velocity_limits: true
+        max_velocity: 1.5
+        has_acceleration_limits: true
+        max_acceleration: 1.0
+
+joint_state_broadcaster:
+  ros__parameters:
+    use_sim_time: true 
